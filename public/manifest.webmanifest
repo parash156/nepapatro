@@ -1,0 +1,11 @@
+{
+  "name": "SAMVAT — Your Personal Nepali Calendar",
+  "short_name": "SAMVAT",
+  "start_url": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#f3f5f9",
+  "theme_color": "#f3f5f9",
+  "description": "Private BS and AD calendar, festivals and date tools",
+  "icons": []
+}
